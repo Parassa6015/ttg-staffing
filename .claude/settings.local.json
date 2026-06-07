@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm --version)",
+      "Bash(npm install *)",
+      "Bash(npm run *)",
+      "Bash(echo \"started, pid $!\")",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:3000/)",
+      "Bash(kill 70877)",
+      "mcp__Claude_Preview__preview_start",
+      "Bash(node -e \"fetch\\('http://localhost:3000/'\\).then\\(r=>console.log\\('home',r.status\\)\\).catch\\(e=>console.log\\('err',e.message\\)\\)\")",
+      "Bash(perl -pi -e 's/text-slate-300/text-green-100/g; s/text-slate-400/text-green-200/g;' components/sections/hero.tsx components/sections/dual-cta.tsx components/shared/page-hero.tsx components/layout/footer.tsx components/shared/section-heading.tsx)",
+      "Bash(node -e \"fetch\\('http://localhost:3000/'\\).then\\(r=>console.log\\(r.status\\)\\)\")",
+      "Read(//private/tmp/**)",
+      "Bash(node -e \"fetch\\('http://localhost:3000/'\\).then\\(r=>r.text\\(\\)\\).then\\(t=>{const m=t.match\\(/_next\\\\/static\\\\/css\\\\/[^\\\\\"']+\\\\.css/\\);console.log\\('css link:', m?m[0]:'NONE FOUND'\\)}\\)\")",
+      "Bash(node -e \"fetch\\('http://localhost:3000/'\\).then\\(r=>console.log\\('home',r.status\\)\\)\")",
+      "Bash(node -e \"fetch\\('http://localhost:3000/employers'\\).then\\(r=>console.log\\(r.status\\)\\)\")"
+    ]
+  }
+}

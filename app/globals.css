@@ -1,0 +1,75 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/*
+ * TTG Staffing Solutions — refreshed design system.
+ * Palette: sophisticated corporate navy (dominant) + warm beige surfaces,
+ * with a forest-green accent for CTAs & highlights. Gold is kept only as a
+ * rare luxe touch (see the `gold` Tailwind scale / Badge variant).
+ */
+@layer base {
+  :root {
+    --background: 40 33% 99%; /* warm off-white */
+    --foreground: 217 47% 14%; /* deep navy ink */
+
+    --card: 0 0% 100%;
+    --card-foreground: 217 47% 14%;
+
+    --primary: 217 47% 20%; /* navy-800 */
+    --primary-foreground: 40 33% 99%;
+
+    --secondary: 40 36% 92%; /* soft beige */
+    --secondary-foreground: 217 47% 20%;
+
+    --muted: 40 30% 94%; /* warm beige-gray */
+    --muted-foreground: 215 16% 42%;
+
+    --accent: 152 52% 32%; /* vibrant forest / golf green */
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 72% 45%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 38 22% 86%;
+    --input: 38 20% 82%;
+    --ring: 152 40% 34%; /* green focus ring */
+
+    --radius: 0.6rem;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+  ::selection {
+    @apply bg-accent/30 text-foreground;
+  }
+}
+
+@layer components {
+  /* Consistent section vertical rhythm */
+  .section {
+    @apply py-20 md:py-28;
+  }
+  /* Rich emerald-green gradient used by hero / dark bands */
+  .bg-brand-gradient {
+    background-image: linear-gradient(
+      135deg,
+      hsl(158 60% 11%) 0%,
+      hsl(154 54% 19%) 52%,
+      hsl(150 50% 28%) 100%
+    );
+  }
+  .text-balance {
+    text-wrap: balance;
+  }
+}
